@@ -1,0 +1,412 @@
+﻿.about-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F8FBFD, #EAF1F5);
+  color: #344B5A;
+  font-family: "Times New Roman", serif;
+}
+
+.about-navbar {
+  min-height: 80px;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  background: white;
+  border-bottom: 1px solid #DCE6ED;
+}
+
+.about-logo {
+  color: #536B7B;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.about-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.about-nav-links a {
+  color: #536B7B;
+  font-size: 17px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.about-nav-links a:hover,
+.about-nav-links .about-active-link {
+  color: #7899AF;
+  font-weight: bold;
+}
+
+.about-main {
+  width: min(1100px, 88%);
+  margin: auto;
+  padding: 65px 0 90px;
+}
+
+.about-hero {
+  margin-bottom: 35px;
+}
+
+.about-eyebrow {
+  color: #7899AF;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.about-hero h1 {
+  color: #344B5A;
+  font-size: clamp(42px, 6vw, 60px);
+  margin-bottom: 14px;
+}
+
+.about-hero h1 span {
+  color: #7899AF;
+}
+
+.about-lead {
+  color: #718593;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.about-card,
+.education-card,
+.certification-card {
+  background: #FFFFFF;
+  border: 1px solid #E0E9EF;
+  border-radius: 18px;
+  box-shadow: 0 9px 28px rgba(83, 107, 123, 0.06);
+}
+
+.about-card {
+  padding: 30px;
+  margin-bottom: 65px;
+}
+
+.about-section {
+  margin-top: 65px;
+}
+
+.about-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.about-section-heading h2 {
+  color: #344B5A;
+  font-size: 32px;
+}
+
+.about-section-description {
+  color: #718593;
+  font-size: 16px;
+  margin-top: 9px;
+  line-height: 1.5;
+}
+
+.about-story-content > p,
+.about-detail-block p {
+  color: #718593;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.about-detail-block {
+  margin-top: 22px;
+}
+
+.about-detail-block h3 {
+  color: #536B7B;
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.about-action-btn {
+  border: none;
+  border-radius: 25px;
+  background: #7899AF;
+  color: white;
+  padding: 12px 21px;
+  font-family: "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.about-action-btn:hover {
+  background: #536B7B;
+  transform: translateY(-2px);
+}
+
+.about-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.about-form h3 {
+  color: #536B7B;
+  font-size: 23px;
+}
+
+.about-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #536B7B;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.about-form input,
+.about-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #D2E0E9;
+  border-radius: 10px;
+  background: #FBFDFE;
+  color: #344B5A;
+  font-family: "Times New Roman", serif;
+  font-size: 16px;
+  outline: none;
+}
+
+.about-form input:focus,
+.about-form textarea:focus {
+  border-color: #7899AF;
+  box-shadow: 0 0 0 3px rgba(120, 153, 175, 0.12);
+}
+
+.about-form textarea {
+  resize: vertical;
+}
+
+.about-entry-form {
+  padding: 25px;
+  margin-bottom: 25px;
+  background: white;
+  border: 1px solid #DCE6ED;
+  border-radius: 16px;
+}
+
+.about-form-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.about-cancel-btn {
+  border: 1px solid #D2E0E9;
+  border-radius: 25px;
+  padding: 11px 21px;
+  background: white;
+  color: #607D91;
+  font-family: "Times New Roman", serif;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.education-list {
+  display: grid;
+  gap: 18px;
+}
+
+.education-card {
+  display: flex;
+  gap: 20px;
+  padding: 25px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.education-card:hover,
+.certification-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(83, 107, 123, 0.11);
+}
+
+.education-marker {
+  flex: 0 0 13px;
+  width: 13px;
+  height: 13px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: #7899AF;
+  box-shadow: 0 0 0 6px #EAF1F5;
+}
+
+.education-card-content {
+  flex: 1;
+}
+
+.education-period {
+  color: #7899AF;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.education-card h3 {
+  margin-top: 8px;
+  color: #344B5A;
+  font-size: 23px;
+}
+
+.education-card h4 {
+  margin-top: 6px;
+  color: #607D91;
+  font-size: 18px;
+}
+
+.education-card p {
+  margin-top: 12px;
+  color: #718593;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.about-card-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.about-card-actions button {
+  border: none;
+  background: transparent;
+  color: #7899AF;
+  font-family: "Times New Roman", serif;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.about-card-actions button:hover {
+  color: #344B5A;
+  text-decoration: underline;
+}
+
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.certification-card {
+  padding: 26px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.certificate-symbol {
+  display: inline-block;
+  padding: 7px 12px;
+  margin-bottom: 18px;
+  border-radius: 15px;
+  background: #EAF1F5;
+  color: #607D91;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.certification-card h3 {
+  color: #344B5A;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.certificate-issuer {
+  color: #607D91;
+  font-size: 17px;
+}
+
+.certificate-year {
+  margin-top: 8px;
+  color: #7899AF;
+  font-size: 15px;
+}
+
+.certificate-view-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #607D91;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.certificate-view-link:hover {
+  color: #344B5A;
+  text-decoration: underline;
+}
+
+.about-empty-state {
+  padding: 35px 25px;
+  border: 1px dashed #B8CBD8;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.65);
+  text-align: center;
+}
+
+.about-empty-state h3 {
+  color: #536B7B;
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.about-empty-state p {
+  color: #718593;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+  .about-navbar {
+    flex-direction: column;
+  }
+
+  .about-nav-links {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .about-main {
+    width: 90%;
+    padding-top: 45px;
+  }
+}
+
+@media (max-width: 560px) {
+  .about-nav-links {
+    gap: 11px;
+  }
+
+  .about-nav-links a {
+    font-size: 15px;
+  }
+
+  .about-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .about-card {
+    padding: 21px;
+  }
+
+  .certification-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    padding: 20px;
+  }
+}

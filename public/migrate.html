@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Data Migration</title>
+</head>
+<body style="font-family:Arial;padding:30px">
+  <h2>Portfolio to SQLite Migration</h2>
+  <p id="status">Ready to migrate your saved portfolio data.</p>
+  <button id="migrate">Migrate portfolio data</button>
+  <pre id="results"></pre>
+
+  <script>
+    const sections = [
+      "portfolioProfile",
+      "portfolioAbout",
+      "portfolioAboutEducation",
+      "portfolioCertifications",
+      "portfolioSkills",
+      "portfolioProjects",
+      "portfolioExperience",
+      "portfolioContact"
+    ];
+
+    document.getElementById("migrate").onclick = async () => {
+      const status = document.getElementById("status");
+      const results = document.getElementById("results");
+      const button = document.getElementById("migrate");
+
+      button.disabled = true;
+      results.textContent = "";
+
+      let migrated = 0;
+      let skipped = 0;
+
+      for (const section of sections) {
+        const saved = localStorage.getItem(section);
+
+        if (saved === null) {
+          skipped++;
+          results.textContent += section + ": No local data found\n";
+          continue;
+        }
+
+        try {
+          const content = JSON.parse(saved);
+
+          const response = await fetch(
+            "http://127.0.0.1:5000/api/portfolio/" + section,
+            {
+              method: "PUT",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ content })
+            }
+          );
+
+          if (!response.ok) {
+            throw new Error(await response.text());
+          }
+
+          migrated++;
+          results.textContent += section + ": Migrated successfully\n";
+        } catch (error) {
+          results.textContent += section + ": FAILED - " + error.message + "\n";
+        }
+      }
+
+      status.textContent =
+        "Migration finished. Migrated: " + migrated + ", skipped: " + skipped;
+
+      button.disabled = false;
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Times New Roman", serif;
+}
+
+/* =====================================
+   GLOBAL RESPONSIVE DESIGN
+   ===================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: "Times New Roman", serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Tablet and smaller screens */
+@media (max-width: 850px) {
+  nav,
+  .navbar,
+  .about-navbar,
+  .projects-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .nav-links,
+  .about-nav-links,
+  .projects-nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 40px 5%;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-image {
+    margin: 30px auto 0;
+  }
+
+  .hero-buttons,
+  .social-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  .navbar,
+  .about-navbar,
+  .projects-navbar {
+    padding: 15px 4%;
+  }
+
+  .nav-links,
+  .about-nav-links,
+  .projects-nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a,
+  .about-nav-links a,
+  .projects-nav-links a {
+    font-size: 14px;
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 35px 5%;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-role {
+    font-size: 23px;
+  }
+
+  .description {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .photo-background {
+    width: 270px;
+    height: 270px;
+    max-width: 85vw;
+    max-height: 85vw;
+  }
+
+  .hero-buttons,
+  .social-buttons {
+    justify-content: center;
+  }
+
+  .hero-buttons a,
+  .social-btn,
+  .resume-btn {
+    max-width: 100%;
+  }
+
+  .projects-main,
+  .about-main {
+    width: 92%;
+    padding-top: 35px;
+  }
+
+  .projects-grid,
+  .certification-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-form,
+  .about-form {
+    max-width: 100%;
+  }
+
+  .project-form input,
+  .project-form textarea,
+  .project-form select,
+  .about-form input,
+  .about-form textarea {
+    max-width: 100%;
+  }
+
+  .project-card-footer,
+  .projects-heading-bottom {
+    flex-wrap: wrap;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    max-width: 100%;
+  }
+}
